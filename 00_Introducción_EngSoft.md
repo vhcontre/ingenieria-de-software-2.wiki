@@ -1,43 +1,43 @@
-# 📘 Ingeniería de Software II - Introducción
+# 📘 Ingeniería de Software II - Introducción 🚀
 
-## Conceptos generales
+## 📌 Conceptos generales
 
 La Ingeniería de Software es la disciplina que estudia los métodos, herramientas y procesos para desarrollar software de calidad, de forma organizada y eficiente. Se enfoca en la planificación, construcción, mantenimiento y evolución del producto.
 
-## Ciclo de vida del software
+## 🔄 Ciclo de vida del software
 
 Un sistema software atraviesa varias etapas desde su concepción hasta su retiro:
 
-- **Análisis y especificación de requisitos**  
-- **Diseño**  
-- **Implementación**  
-- **Pruebas**  
-- **Despliegue**  
-- **Mantenimiento**
+- 📝 **Análisis y especificación de requisitos**  
+- 🏗️ **Diseño**  
+- 💻 **Implementación**  
+- ✅ **Pruebas**  
+- 🚀 **Despliegue**  
+- 🔧 **Mantenimiento**
 
-## Modelos de proceso
+## 🗂️ Modelos de proceso
 
 Los modelos de proceso representan la forma en que se organiza y ejecuta el desarrollo. Algunos modelos clave:
 
-- Modelo lineal secuencial (Cascada)  
-- Modelo de prototipos  
-- Modelo incremental  
-- Modelo en espiral  
-- Modelo de desarrollo concurrente  
-- Modelo de ensamblaje de componentes  
-- Modelos formales
+- 📈 Modelo lineal secuencial (Cascada)  
+- 🧩 Modelo de prototipos  
+- ➕ Modelo incremental  
+- 🌀 Modelo en espiral  
+- 🔄 Modelo de desarrollo concurrente  
+- 🧱 Modelo de ensamblaje de componentes  
+- 📐 Modelos formales
 
-## Gestión del proyecto de software
+## 📋 Gestión del proyecto de software
 
-- Formación y gestión de equipos  
-- Planificación y seguimiento  
-- Gestión de riesgos  
-- Control de calidad  
-- Administración de la configuración  
+- 👥 Formación y gestión de equipos  
+- 🗓️ Planificación y seguimiento  
+- ⚠️ Gestión de riesgos  
+- ✔️ Control de calidad  
+- 📦 Administración de la configuración  
 
 ---
 
-## Relación con la planificación del curso
+## 📅 Relación con la planificación del curso
 
 | Semana | Temas relacionados                      |
 |--------|----------------------------------------|
@@ -47,7 +47,7 @@ Los modelos de proceso representan la forma en que se organiza y ejecuta el desa
 
 ---
 
-## Referencias recomendadas
+## 📚 Referencias recomendadas
 
 - Ian Sommerville - *Ingeniería de Software*  
 - Roger S. Pressman - *Ingeniería del Software: Un enfoque práctico*  
@@ -55,7 +55,7 @@ Los modelos de proceso representan la forma en que se organiza y ejecuta el desa
 
 ---
 
-## ¿Cómo aprovechar este contenido?
+## 💡 ¿Cómo aprovechar este contenido?
 
 - Leer con atención para comprender los conceptos base.  
 - Reflexionar sobre los modelos de proceso y su impacto en el proyecto.  
@@ -63,4 +63,3 @@ Los modelos de proceso representan la forma en que se organiza y ejecuta el desa
 - Revisar los ejercicios y ejemplos prácticos en la sección de la planificación.
 
 ---
-
