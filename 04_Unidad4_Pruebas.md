@@ -31,4 +31,77 @@ El testing permite **detectar errores**, **verificar funcionalidades**, y **aume
 ## 🧬 Estrategia general
 
 La **pirámide de testing** propone enfocar el esfuerzo así:
+🔼 UI Tests (pocos, costosos)
+⬆️ Integración (moderado)
+⬆️ Unitarios (muchos, rápidos)
 
+---
+
+
+---
+
+## 🔧 Herramientas
+
+- **pytest** — Framework principal para pruebas en Python.
+- **httpx** y **TestClient** — Pruebas de endpoints FastAPI.
+- **coverage** — Medición de cobertura de pruebas.
+- **GitHub Actions** — Corre pruebas automáticamente en cada push.
+
+---
+
+## 📌 Ejemplo simple
+
+```python
+def sumar(a, b):
+    return a + b
+
+def test_sumar():
+    assert sumar(2, 3) == 5
+```
+
+Y para pruebas de API:
+
+```python
+from fastapi.testclient import TestClient
+from app.main import app
+
+client = TestClient(app)
+
+def test_crear_producto():
+    response = client.post("/productos/", json={"nombre": "Mouse", "stock": 10})
+    assert response.status_code == 201
+```
+
+## 🔗 Relación con la planificación
+
+| Semana | Aplicación concreta                                  |
+| ------ | ---------------------------------------------------- |
+| 2      | Primeras pruebas unitarias en lógica de dominio      |
+| 3–4    | Pruebas sobre CRUD, validaciones y reglas de negocio |
+| 5      | Endpoints protegidos: pruebas con autenticación      |
+| 6      | Pruebas de integración y cobertura automatizada      |
+| 9      | Pruebas combinadas web + backend                     |
+
+---
+
+## 📘 Recursos recomendados
+
+* [pytest docs](https://docs.pytest.org/)
+* FastAPI Testing: [https://fastapi.tiangolo.com/tutorial/testing/](https://fastapi.tiangolo.com/tutorial/testing/)
+* Real Python: *Testing in Python* (artículos y videos)
+
+---
+
+## 📝 Actividades sugeridas
+
+* Crear pruebas unitarias para métodos clave del dominio.
+* Agregar al menos un test por endpoint.
+* Configurar GitHub Actions para correr `pytest` automáticamente.
+
+---
+
+## 🧠 Cierre
+
+> “No es sólo cuestión de probar si el software funciona, sino **si funciona correctamente en todos los casos previstos y ante errores**.”
+
+---
