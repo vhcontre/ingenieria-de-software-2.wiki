@@ -1,4 +1,4 @@
-# 📘 Ingeniería de Software II - Introducción 🚀
+# 📘 Ingeniería de Software II - Introducción
 
 ## 📌 Conceptos generales
 
