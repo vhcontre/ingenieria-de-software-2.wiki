@@ -30,7 +30,7 @@ El testing permite **detectar errores**, **verificar funcionalidades**, y **aume
 
 ## 🧬 Estrategia general
 
-La **pirámide de testing** propone enfocar el esfuerzo así:
+La **pirámide de testing** propone enfocar el esfuerzo así:  
 🔼 UI Tests (pocos, costosos)  
 ⬆️ Integración (moderado)  
 ⬆️ Unitarios (muchos, rápidos)  
