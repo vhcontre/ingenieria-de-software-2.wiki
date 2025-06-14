@@ -38,7 +38,6 @@ La **pirámide de testing** propone enfocar el esfuerzo así:
 ---
 
 
----
 
 ## 🔧 Herramientas
 
