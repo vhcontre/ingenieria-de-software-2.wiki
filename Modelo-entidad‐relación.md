@@ -19,6 +19,7 @@ erDiagram
         int id PK
         string nombre
         string sku
+        int stock
         string descripcion
     }
     DEPOSITO {
