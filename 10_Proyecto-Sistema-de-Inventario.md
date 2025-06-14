@@ -1,4 +1,4 @@
-# 📦 Sistema de Inventario 2025
+# 📦 Sistema de Inventario MVHC S.R.L
 
 Proyecto educativo desarrollado como parte del curso de Ingeniería de Software.
 
