@@ -1,4 +1,4 @@
-# 🗂️ Unidad 5 — Administración de configuración y control de versiones
+# 🗂️ Administración de configuración y control de versiones
 
 ## 🎯 Objetivos
 
