@@ -1,4 +1,4 @@
-# ✅ Unidad 7 — Buenas prácticas de desarrollo
+# ✅ Buenas prácticas de desarrollo
 
 ## 🎯 Objetivos
 
