@@ -1,4 +1,4 @@
-# 🧱 Unidad 3 — Diseño Arquitectónico y Patrones de Software
+# 🧱 Diseño Arquitectónico y Patrones de Software
 
 ## 🎯 Objetivos
 
