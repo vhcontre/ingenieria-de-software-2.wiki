@@ -1,4 +1,4 @@
-# 📆 Unidad 6 — Planificación del proyecto
+# 📆 Planificación del proyecto
 
 ## 🎯 Objetivos
 
