@@ -1,4 +1,4 @@
-# ⚠️ Unidad 2 — Gestión de Riesgos en Ingeniería de Software
+# ⚠️ Gestión de Riesgos en Ingeniería de Software
 
 ## 🎯 Objetivos
 
