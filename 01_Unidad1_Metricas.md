@@ -1,4 +1,4 @@
-# 📏 Unidad 1 — Métricas y medición del software
+# 📏 Métricas y medición del software
 
 ## 🎯 Objetivos
 
