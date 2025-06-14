@@ -26,6 +26,7 @@ classDiagram
         +string nombre
         +string sku
         +string descripcion
+        +int stock
         +List~Movimiento~ movimientos
     }
 
