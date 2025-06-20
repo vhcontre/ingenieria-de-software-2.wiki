@@ -1,6 +1,6 @@
 # 📦 Sistema de Inventario MVH S.R.L
 
-Proyecto educativo desarrollado como parte del curso de Ingeniería de Software.
+Proyecto educativo desarrollado como parte de la asignatura: Ingeniería de Software II.
 
 ## 📁 Estructura del Proyecto
 
