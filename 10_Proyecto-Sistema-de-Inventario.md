@@ -83,16 +83,10 @@ Proyecto educativo desarrollado como parte de la asignatura: Ingeniería de Soft
 ## 🚀 Tecnologías Utilizadas
 
 - **Backend:** Python, FastAPI, SQLAlchemy
-- **Frontend:** Angular, TypeScript
+- **Frontend:** Flask + Jinja2 
 - **Base de Datos:** MySQL (puede cambiarse fácilmente)
 - **Otros:** GitHub, Docker, GitHub Actions (CI/CD)
 
-## 📦 Requisitos Iniciales
-
-- Python 3.10+
-- Flask + Jinja2
-- Docker + Docker Compose
-- VS Code
 
 ## 📜 Objetivos del Proyecto
 
