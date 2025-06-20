@@ -5,7 +5,7 @@ Proyecto educativo desarrollado como parte de la asignatura: Ingeniería de Soft
 ## 📁 Estructura del Proyecto
 
 - `backend/`: API RESTful construida con FastAPI (Python).
-- `frontend/`: Aplicación SPA en Angular.
+- `test/`: Contiene pruebas unitarias e integración.
 - `docs/`: Diagramas, especificaciones y documentación.
 - `docker-compose.yml`: Configuración para entorno de desarrollo completo.
 
