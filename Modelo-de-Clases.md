@@ -27,6 +27,7 @@ classDiagram
         +string sku
         +string descripcion
         +int stock
+        +stock_minimo
         +List~Movimiento~ movimientos
     }
 
