@@ -20,6 +20,7 @@ erDiagram
         string nombre
         string sku
         int stock
+        int stock_minimo
         string descripcion
     }
     DEPOSITO {
